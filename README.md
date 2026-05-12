@@ -1,0 +1,1 @@
+Erro na conexão com o núcleo neural.
